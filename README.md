@@ -1,6 +1,8 @@
 # Rembrandt Residencial | Landing page
 
-**Link de teste:** ainda não publicado.
+**Link de teste:** https://lp-rembrandt.vercel.app (atualizado em 07/12/2026 às 19:20)
+
+O link de teste está fora dos buscadores (veja "Indexação").
 
 Landing page do Rembrandt Residencial, no bairro Barranco, em Taubaté (SP). Realização Coli. Feita a partir do modelo das LPs do Diamond Residencial e do Âmbar Residencial, com a mesma estrutura e os mesmos componentes.
 
