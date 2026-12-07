@@ -220,7 +220,7 @@ export const rembrandt: Empreendimento = {
   ],
 
   rodape: {
-    creci: "[A CONFIRMAR: CRECI]",
+    creci: "CRECI 20.651",
     registro: "Incorporação registrada na matrícula nº 143.892 do Cartório de Registro de Imóveis de Taubaté (SP). Projeto aprovado na Prefeitura de Taubaté sob nº 7.296/2017.",
     incorporacao: "Residencial Rembrandt Emp. Imob. Ltda., CNPJ 26.136.345/0001-60",
     avisos: [
